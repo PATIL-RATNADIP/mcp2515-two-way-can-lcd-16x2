@@ -136,7 +136,7 @@ CHECK CAN BUS
 ## 📂 Suggested Repository Structure
 
 ```text
-arduino-can-lcd-tx-rx/
+lcd-tx-rx/
 ├── node1/
 │   └── node1.ino       # Node 1 firmware (MY_NODE_ID: 0x101, PEER_ID: 0x102)
 ├── node2/
